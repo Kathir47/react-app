@@ -15,7 +15,7 @@ jobs:
       - name: Build image
         run: docker build -t kathir47/react-app:ci . 
       - name: Scan image
-        uses: aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8v0.36.0
+        uses: aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8 v0.36.0
         with:
           image-ref: kathir47/react-app:ci
           severity: HIGH,CRITICAL

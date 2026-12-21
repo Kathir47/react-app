@@ -1,0 +1,11 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8200:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:80"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+      start_period: 8s
